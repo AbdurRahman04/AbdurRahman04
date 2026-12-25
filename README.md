@@ -3,6 +3,13 @@
 <p align="center"><strong>Applied statistics · Demographic forecasting · Machine learning</strong></p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/abdur-rahman-8aa0a914a"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
+  <a href="https://abdurrahman04.github.io/-/"><img src="https://img.shields.io/badge/Academic%20website-Visit-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Academic website"></a>
+  <a href="https://scholar.google.com/scholar?q=%22Abdur+Rahman%22+%22King+Fahd+University%22"><img src="https://img.shields.io/badge/Google%20Scholar-Author%20search-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar author search"></a>
+  <a href="https://www.researchgate.net/search.Search.html?query=Abdur%20Rahman%20KFUPM"><img src="https://img.shields.io/badge/ResearchGate-Author%20search-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate author search"></a>
+</p>
+
+<p align="center">
   <a href="#interactive-demos">Interactive demos</a>
   · <a href="#research">Research</a>
   · <a href="https://abdurrahman04.github.io/-/">Academic website</a>
